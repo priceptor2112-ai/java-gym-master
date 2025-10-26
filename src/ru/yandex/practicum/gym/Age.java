@@ -1,5 +1,4 @@
-package ru.yandex.practicum.gym;
-
 public enum Age {
-    CHILD, ADULT
+    CHILD,  // детские группы
+    ADULT   // взрослые группы
 }
